@@ -8,7 +8,7 @@
 </head>
 <body>
 <header>
-
+<h1><b>Check-bot</b></h1>
 <rect  x="14" y="73" width="5" height="5" fill="#fbd868"></rect>
 <picture>
   <img src = 'https://cdn-icons-png.flaticon.com/512/38/38559.png' height="50"> 
