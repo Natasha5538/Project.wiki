@@ -14,7 +14,6 @@
   <source media="(prefers-color-scheme: dark)" srcset="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Russian_rouble_sign_%28PT_Serif_1.000%29.svg/1200px-Russian_rouble_sign_%28PT_Serif_1.000%29.svg.png" width="100" margin-right: "100">
   <source media="(prefers-color-scheme: light)" srcset="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Russian_rouble_sign_%28PT_Serif_1.000%29.svg/1200px-Russian_rouble_sign_%28PT_Serif_1.000%29.svg.png" width="100" margin-right: "100">
   <img alt="Shows an illustrated ." src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Russian_rouble_sign_%28PT_Serif_1.000%29.svg/1200px-Russian_rouble_sign_%28PT_Serif_1.000%29.svg.png" width="100" margin-right: "100>
-
 </picture>
 
 </header>
@@ -30,10 +29,14 @@
 </sectiion>
 <hr>
 <section>
-<h3>Взаимодействие с HTML</h3>
-<p>В языке Markdown можно вставлять любые тэги на языке HTML.
-Большинство конверторов, смогут обработать их вместе с языком
-Markdown.</p>
+<h3>Как работает бот?</h3>
+<p>- Бот предлагает выбрать одну из функций </p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=" ![](https://wampi.ru/image/RXJHC2x)" width="100" margin-right: "100">
+  <source media="(prefers-color-scheme: light)" ![](https://wampi.ru/image/RXJHC2x)" width="100" margin-right: "100">
+  <img alt="Shows an illustrated ." src=" ![](https://wampi.ru/image/RXJHC2x)" width="100" margin-right: "100>
+</picture>
 </section>
 <hr>
 <section id="headings">
