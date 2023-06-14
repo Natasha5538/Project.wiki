@@ -13,25 +13,13 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Russian_rouble_sign_%28PT_Serif_1.000%29.svg/1200px-Russian_rouble_sign_%28PT_Serif_1.000%29.svg.png" width="100" margin-right: "100">
   <source media="(prefers-color-scheme: light)" srcset="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Russian_rouble_sign_%28PT_Serif_1.000%29.svg/1200px-Russian_rouble_sign_%28PT_Serif_1.000%29.svg.png" width="100" margin-right: "100">
-  <img alt="Shows an illustrated ." src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Russian_rouble_sign_%28PT_Serif_1.000%29.svg/1200px-Russian_rouble_sign_%28PT_Serif_1.000%29.svg.png" width="100" margin-right: "100
->
+  <img alt="Shows an illustrated ." src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Russian_rouble_sign_%28PT_Serif_1.000%29.svg/1200px-Russian_rouble_sign_%28PT_Serif_1.000%29.svg.png" width="100" margin-right: "100>
 
 </picture>
 
 </header>
 <main>
-<nav>
-<ul>
-<li><a href="#headings">Заголовки</a></li>
-<li><a href="#emphasis">Значимость</a></li>
-<li><a href="#links">Ссылки</a></li>
-<li><a href="#images">Изображения</a></li>
-<li><a href="#lists">Списки</a></li>
-<li><a href="#quotes">Цитаты
-</a></li>
-<li><a href="#tables">Таблицы</a></li>
-</ul>
-</nav>
+
 <article>
 <h2>Документация о синтаксисе языка</h2>
 <sectiion>
