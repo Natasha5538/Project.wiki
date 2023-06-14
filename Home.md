@@ -11,9 +11,70 @@
 <h1 style="display:inline; margin-left: 20px">Check-bot</h1>
 <rect  x="14" y="73" width="5" height="5" fill="#fbd868"></rect>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Russian_rouble_sign_%28PT_Serif_1.000%29.svg/1200px-Russian_rouble_sign_%28PT_Serif_1.000%29.svg.png" width="100" margin-right: "100">
-  <source media="(prefers-color-scheme: light)" srcset="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Russian_rouble_sign_%28PT_Serif_1.000%29.svg/1200px-Russian_rouble_sign_%28PT_Serif_1.000%29.svg.png" width="100" margin-right: "100">
-  <img alt="Shows an illustrated ." src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Russian_rouble_sign_%28PT_Serif_1.000%29.svg/1200px-Russian_rouble_sign_%28PT_Serif_1.000%29.svg.png" width="100" margin-right: "100>
+  <img src = 'https://cdn-icons-png.flaticon.com/512/38/38559.png' height="50"> 
+</picture>
+<picture>
+  <img src = 'https://cdn-icons-png.flaticon.com/512/38/38559.png' height="50"> 
+</picture>
+<picture>
+  <img src = 'https://cdn-icons-png.flaticon.com/512/38/38559.png' height="50"> 
+</picture>
+<picture>
+  <img src = 'https://cdn-icons-png.flaticon.com/512/38/38559.png' height="50"> 
+</picture>
+<picture>
+  <img src = 'https://cdn-icons-png.flaticon.com/512/38/38559.png' height="50"> 
+</picture>
+<picture>
+  <img src = 'https://cdn-icons-png.flaticon.com/512/38/38559.png' height="50"> 
+</picture>
+<picture>
+  <img src = 'https://cdn-icons-png.flaticon.com/512/38/38559.png' height="50"> 
+</picture>
+<picture>
+  <img src = 'https://cdn-icons-png.flaticon.com/512/38/38559.png' height="50"> 
+</picture>
+<picture>
+  <img src = 'https://cdn-icons-png.flaticon.com/512/38/38559.png' height="50"> 
+</picture>
+<picture>
+  <img src = 'https://cdn-icons-png.flaticon.com/512/38/38559.png' height="50"> 
+</picture>
+<picture>
+  <img src = 'https://cdn-icons-png.flaticon.com/512/38/38559.png' height="50"> 
+</picture>
+<picture>
+  <img src = 'https://cdn-icons-png.flaticon.com/512/38/38559.png' height="50"> 
+</picture>
+<picture>
+  <img src = 'https://cdn-icons-png.flaticon.com/512/38/38559.png' height="50"> 
+</picture>
+<picture>
+  <img src = 'https://cdn-icons-png.flaticon.com/512/38/38559.png' height="50"> 
+</picture>
+<picture>
+  <img src = 'https://cdn-icons-png.flaticon.com/512/38/38559.png' height="50"> 
+</picture>
+<picture>
+  <img src = 'https://cdn-icons-png.flaticon.com/512/38/38559.png' height="50"> 
+</picture>
+<picture>
+  <img src = 'https://cdn-icons-png.flaticon.com/512/38/38559.png' height="50"> 
+</picture>
+<picture>
+  <img src = 'https://cdn-icons-png.flaticon.com/512/38/38559.png' height="50"> 
+</picture>
+<picture>
+  <img src = 'https://cdn-icons-png.flaticon.com/512/38/38559.png' height="50"> 
+</picture>
+<picture>
+  <img src = 'https://cdn-icons-png.flaticon.com/512/38/38559.png' height="50"> 
+</picture>
+<picture>
+  <img src = 'https://cdn-icons-png.flaticon.com/512/38/38559.png' height="50"> 
+</picture>
+<picture>
+  <img src = 'https://cdn-icons-png.flaticon.com/512/38/38559.png' height="50"> 
 </picture>
 
 </header>
@@ -33,9 +94,7 @@
 <p>- Бот предлагает выбрать одну из функций </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset=" ![](https://wampi.ru/image/RXJHC2x)" width="100" margin-right: "100">
-  <source media="(prefers-color-scheme: light)" ![](https://wampi.ru/image/RXJHC2x)" width="100" margin-right: "100">
-  <img alt="Shows an illustrated ." src=" ![](https://wampi.ru/image/RXJHC2x)" width="100" margin-right: "100>
+  <a href="https://wampi.ru/image/RXJHC2x"><img src="https://ie.wampi.ru/2023/06/14/MENYSKA.jpg" alt="MENYSKA.jpg" border="0"  height="500"></a>
 </picture>
 </section>
 <hr>
