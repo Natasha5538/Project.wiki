@@ -58,24 +58,6 @@
 <picture>
   <img src = 'https://cdn-icons-png.flaticon.com/512/38/38559.png' height="50"> 
 </picture>
-<picture>
-  <img src = 'https://cdn-icons-png.flaticon.com/512/38/38559.png' height="50"> 
-</picture>
-<picture>
-  <img src = 'https://cdn-icons-png.flaticon.com/512/38/38559.png' height="50"> 
-</picture>
-<picture>
-  <img src = 'https://cdn-icons-png.flaticon.com/512/38/38559.png' height="50"> 
-</picture>
-<picture>
-  <img src = 'https://cdn-icons-png.flaticon.com/512/38/38559.png' height="50"> 
-</picture>
-<picture>
-  <img src = 'https://cdn-icons-png.flaticon.com/512/38/38559.png' height="50"> 
-</picture>
-<picture>
-  <img src = 'https://cdn-icons-png.flaticon.com/512/38/38559.png' height="50"> 
-</picture>
 
 </header>
 <main>
