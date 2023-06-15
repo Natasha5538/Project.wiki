@@ -3,20 +3,8 @@
 <html lang="ru">
 <head>
 <meta charset="UTF-8">
-<section class="card">
-  <div class="card--content"></div>
-  <div class="card--content"></div>
-  <div class="card--content"></div>
-  <div class="card--content"></div>
-  <div class="card--content"></div>
-  <div class="card--content"></div>
-  <div class="card--content"></div>
-  <div class="card--content"></div>
-  <div class="card--content"></div>
-  <div class="card--content"></div>
-</section>
-
 </head>
+
 <body>
 <header>
 <h1><b>Check-bot</b></h1>
