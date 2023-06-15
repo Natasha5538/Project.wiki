@@ -3,7 +3,18 @@
 <html lang="ru">
 <head>
 <meta charset="UTF-8">
-
+<section class="card">
+  <div class="card--content"></div>
+  <div class="card--content"></div>
+  <div class="card--content"></div>
+  <div class="card--content"></div>
+  <div class="card--content"></div>
+  <div class="card--content"></div>
+  <div class="card--content"></div>
+  <div class="card--content"></div>
+  <div class="card--content"></div>
+  <div class="card--content"></div>
+</section>
 
 </head>
 <body>
@@ -80,9 +91,9 @@
 <p>- При выборе кнопки "Курсы валют", бот предоставит данные об интересующем пользователя курсе валюты, данные о которых импортирует с API сайта центро-банка. </p>
 <p>- При выборе кнопки "Конвертация рублей в валюту", бот рассчитывает сколько валюты получит пользователь конвертируя заданную сумму рублей.</p>
 <p>- При выборе кнопки "Конвертация валюты в рубли", бот рассчитывает сколько рублей получит пользователь обменяв заданную сумму валюты.</p>
-<marquee>
+
 <picture>
-  <a href="https://wampi.ru/image/RXJHC2x"><img src="https://ie.wampi.ru/2023/06/14/MENYSKA.jpg" alt="MENYSKA.jpg" border="0"  height="500"></a>
+<a href="https://wampi.ru/image/RXJHC2x"><img src="https://ie.wampi.ru/2023/06/14/MENYSKA.jpg" alt="MENYSKA.jpg" border="0"  height="500"></a>
 </picture>
 <picture>
 <a href="https://wampi.ru/image/RXZJhma"><img src="https://ie.wampi.ru/2023/06/15/photo_2023-06-15_10-46-38.jpg" alt="photo_2023-06-15_10-46-38.jpg" border="0" height="500"></a>
@@ -90,13 +101,7 @@
 <picture>
 <a href="https://wampi.ru/image/RXJILAt"><img src="https://im.wampi.ru/2023/06/14/photo_5210910918194613635_y.jpg" alt="photo_5210910918194613635_y.jpg" border="0" height="500"></a>
 </picture>
-<picture>
-<a href="https://wampi.ru/image/RXJILAt"><img src="https://im.wampi.ru/2023/06/14/photo_5210910918194613635_y.jpg" alt="photo_5210910918194613635_y.jpg" border="0" height="500"></a>
-</picture>
-<picture>
-<a href="https://wampi.ru/image/RXJILAt"><img src="https://im.wampi.ru/2023/06/14/photo_5210910918194613635_y.jpg" alt="photo_5210910918194613635_y.jpg" border="0" height="500"></a>
-</picture>
-</marquee>
+
 </section>
 <hr>
 <section id="headings">
